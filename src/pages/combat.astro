@@ -2,27 +2,27 @@
 import Layout from '../layouts/Layout.astro';
 ---
 
-<Layout title="Kamp" section="combat">
-  <h1>⚔️ Kamp</h1>
-  <p class="intro">På din tur kan du bruge én main action, én maneuver og én move action - i enhver rækkefølge.</p>
+<Layout title="Combat" section="combat">
+  <h1>⚔️ Combat</h1>
+  <p class="intro">On your turn you can use one main action, one maneuver, and one move action - in any order.</p>
 
   <section class="section">
-    <h2>Din Tur</h2>
+    <h2>Your Turn</h2>
     <div class="turn-actions">
       <div class="action-card main">
         <div class="action-header">
           <span class="action-icon">⚔️</span>
           <h3>Main Action</h3>
         </div>
-        <p>Din primære handling. Bruges til:</p>
+        <p>Your primary action. Used for:</p>
         <ul>
-          <li>Bruge en <strong>ability</strong></li>
-          <li>Lave et <strong>Free Strike</strong></li>
-          <li><strong>Charge</strong> (bevæg + angreb)</li>
-          <li><strong>Defend</strong> (double bane mod dig)</li>
-          <li><strong>Heal</strong> (hjælp adjacent ally)</li>
+          <li>Using an <strong>ability</strong></li>
+          <li>Making a <strong>Free Strike</strong></li>
+          <li><strong>Charge</strong> (move + attack)</li>
+          <li><strong>Defend</strong> (double bane against you)</li>
+          <li><strong>Heal</strong> (help adjacent ally)</li>
         </ul>
-        <p class="note">Kan bruges som maneuver eller move action i stedet.</p>
+        <p class="note">Can be used as a maneuver or move action instead.</p>
       </div>
 
       <div class="action-card maneuver">
@@ -30,12 +30,12 @@ import Layout from '../layouts/Layout.astro';
           <span class="action-icon">🤺</span>
           <h3>Maneuver</h3>
         </div>
-        <p>Sekundær handling. Bruges til:</p>
+        <p>Secondary action. Used for:</p>
         <ul>
-          <li><strong>Aid Attack</strong> (+edge til ally)</li>
-          <li><strong>Catch Breath</strong> (brug Recovery)</li>
+          <li><strong>Aid Attack</strong> (+edge to ally)</li>
+          <li><strong>Catch Breath</strong> (use Recovery)</li>
           <li><strong>Grab</strong> / <strong>Escape Grab</strong></li>
-          <li><strong>Knockback</strong> (skub adjacent fjende)</li>
+          <li><strong>Knockback</strong> (push adjacent enemy)</li>
           <li><strong>Hide</strong> / <strong>Search</strong></li>
           <li><strong>Stand Up</strong></li>
         </ul>
@@ -46,73 +46,73 @@ import Layout from '../layouts/Layout.astro';
           <span class="action-icon">🏃</span>
           <h3>Move Action</h3>
         </div>
-        <p>Bevægelse på kortet:</p>
+        <p>Movement on the map:</p>
         <ul>
-          <li><strong>Advance</strong> - Bevæg op til din speed</li>
+          <li><strong>Advance</strong> - Move up to your speed</li>
           <li><strong>Disengage</strong> - Shift 1 square</li>
-          <li><strong>Ride</strong> - Bevæg dit mount</li>
+          <li><strong>Ride</strong> - Move your mount</li>
         </ul>
-        <p class="note">Advance kan splittes op omkring dine andre actions.</p>
+        <p class="note">Advance can be split around your other actions.</p>
       </div>
     </div>
   </section>
 
   <section class="section">
-    <h2>Vigtige Maneuvers</h2>
+    <h2>Important Maneuvers</h2>
     <div class="maneuver-grid">
       <div class="maneuver-card">
         <h4>Aid Attack</h4>
-        <p>Vælg adjacent enemy. Næste ally's ability roll mod dem får <strong>edge</strong>.</p>
+        <p>Choose adjacent enemy. Next ally's ability roll against them gets <strong>edge</strong>.</p>
       </div>
       <div class="maneuver-card">
         <h4>Catch Breath</h4>
-        <p>Brug en <strong>Recovery</strong> og gendan Stamina = din recovery value.</p>
+        <p>Use a <strong>Recovery</strong> and restore Stamina = your recovery value.</p>
       </div>
       <div class="maneuver-card">
         <h4>Grab</h4>
-        <p>Ability roll mod adjacent target. Ved success er de <strong>grabbed</strong>.</p>
+        <p>Ability roll against adjacent target. On success they're <strong>grabbed</strong>.</p>
       </div>
       <div class="maneuver-card">
         <h4>Knockback</h4>
-        <p>Skub adjacent creature væk fra dig. De kan lave resistance test.</p>
+        <p>Push adjacent creature away from you. They can make a resistance test.</p>
       </div>
       <div class="maneuver-card">
         <h4>Stand Up</h4>
-        <p>Afslut <strong>prone</strong> på dig selv eller willing adjacent creature.</p>
+        <p>End <strong>prone</strong> on yourself or willing adjacent creature.</p>
       </div>
       <div class="maneuver-card">
         <h4>Hide</h4>
-        <p>Gem dig fra creatures der ikke observerer dig. Kræver concealment/cover.</p>
+        <p>Hide from creatures not observing you. Requires concealment/cover.</p>
       </div>
     </div>
   </section>
 
   <section class="section">
-    <h2>Bevægelse & Positionering</h2>
+    <h2>Movement & Positioning</h2>
     <div class="movement-info">
       <div class="move-type">
         <h4>⬆️ Shift</h4>
-        <p>Bevægelse der <strong>ikke</strong> provokerer opportunity attacks.</p>
+        <p>Movement that <strong>doesn't</strong> provoke opportunity attacks.</p>
       </div>
       <div class="move-type">
         <h4>📍 Difficult Terrain</h4>
-        <p>Koster +1 square at entre. Kan ikke shift ind/ud.</p>
+        <p>Costs +1 square to enter. Can't shift into/out of.</p>
       </div>
       <div class="move-type">
         <h4>🔥 Damaging Terrain</h4>
-        <p>Giver skade ved ophold/bevægelse. Kan ikke shift eller hoppe ud.</p>
+        <p>Deals damage when staying/moving. Can't shift or jump out.</p>
       </div>
       <div class="move-type">
         <h4>🎯 Flanking</h4>
-        <p>2+ allierte på modsatte sider af enemy = <strong>edge</strong> på melee strikes.</p>
+        <p>2+ allies on opposite sides of enemy = <strong>edge</strong> on melee strikes.</p>
       </div>
       <div class="move-type">
         <h4>⬆️ High Ground</h4>
-        <p>Du er fuldt over target = <strong>edge</strong> på ability roll.</p>
+        <p>You're fully above target = <strong>edge</strong> on ability roll.</p>
       </div>
       <div class="move-type">
         <h4>🏃 Opportunity Attack</h4>
-        <p>Når enemy forlader adjacent square uden shift/teleport, kan du lave melee free strike.</p>
+        <p>When enemy leaves adjacent square without shift/teleport, you can make a melee free strike.</p>
       </div>
     </div>
   </section>
@@ -122,18 +122,18 @@ import Layout from '../layouts/Layout.astro';
     <div class="forced-grid">
       <div class="forced-card">
         <h4>Push</h4>
-        <p>Skub target <strong>væk</strong> fra dig i lige linje.</p>
+        <p>Push target <strong>away</strong> from you in a straight line.</p>
       </div>
       <div class="forced-card">
         <h4>Pull</h4>
-        <p>Træk target <strong>mod</strong> dig i lige linje.</p>
+        <p>Pull target <strong>toward</strong> you in a straight line.</p>
       </div>
       <div class="forced-card">
         <h4>Slide</h4>
-        <p>Flyt target i <strong>enhver</strong> retning.</p>
+        <p>Move target in <strong>any</strong> direction.</p>
       </div>
     </div>
-    <p class="note">Stability reducerer forced movement. Forced movement provokerer ikke opportunity attacks.</p>
+    <p class="note">Stability reduces forced movement. Forced movement doesn't provoke opportunity attacks.</p>
   </section>
 
   <section class="section">
@@ -141,13 +141,13 @@ import Layout from '../layouts/Layout.astro';
     <div class="cover-grid">
       <div class="cover-card">
         <h4>🧱 Cover</h4>
-        <p>Mindst halvdelen blokeret af solid forhindring.</p>
-        <p class="effect">Damage-dealing abilities mod dig tager <strong>bane</strong>.</p>
+        <p>At least half blocked by a solid obstacle.</p>
+        <p class="effect">Damage-dealing abilities against you take <strong>bane</strong>.</p>
       </div>
       <div class="cover-card">
         <h4>🌫️ Concealment</h4>
-        <p>Form dækket af mørke, tåge, etc. (ikke solid)</p>
-        <p class="effect">Strikes mod dig tager <strong>bane</strong>.</p>
+        <p>Form covered by darkness, fog, etc. (not solid)</p>
+        <p class="effect">Strikes against you take <strong>bane</strong>.</p>
       </div>
     </div>
   </section>
@@ -157,19 +157,19 @@ import Layout from '../layouts/Layout.astro';
     <div class="stamina-info">
       <div class="stamina-card">
         <h4>💛 Winded</h4>
-        <p>Når din Stamina ≤ halvdelen af max.</p>
+        <p>When your Stamina ≤ half of max.</p>
       </div>
       <div class="stamina-card">
         <h4>💀 Dying</h4>
-        <p>Når Stamina er 0 eller under (men over −winded).</p>
+        <p>When Stamina is 0 or below (but above −winded).</p>
         <ul>
-          <li>Du er <strong>bleeding</strong></li>
-          <li>Kan ikke bruge Catch Breath</li>
+          <li>You're <strong>bleeding</strong></li>
+          <li>Can't use Catch Breath</li>
         </ul>
       </div>
       <div class="stamina-card">
-        <h4>☠️ Død</h4>
-        <p>Når Stamina = negative af din winded value.</p>
+        <h4>☠️ Dead</h4>
+        <p>When Stamina = negative of your winded value.</p>
       </div>
     </div>
   </section>

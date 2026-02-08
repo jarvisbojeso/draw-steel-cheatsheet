@@ -2,15 +2,15 @@
 import Layout from '../layouts/Layout.astro';
 ---
 
-<Layout title="Hurtig Reference" section="quick-ref">
-  <h1>📋 Hurtig Reference</h1>
-  <p class="intro">Alt det vigtigste på én side. Print den ud eller hav den åben under spil!</p>
+<Layout title="Quick Reference" section="quick-ref">
+  <h1>📋 Quick Reference</h1>
+  <p class="intro">All the essentials on one page. Print it out or keep it open during play!</p>
 
   <div class="print-grid">
     <!-- Power Rolls -->
     <section class="ref-section">
       <h2>🎲 Power Rolls</h2>
-      <div class="formula">2d10 + Karakteristik</div>
+      <div class="formula">2d10 + Characteristic</div>
       <table class="compact">
         <tr><td class="tier t1">Tier 1</td><td>≤ 11</td></tr>
         <tr><td class="tier t2">Tier 2</td><td>12-16</td></tr>
@@ -19,13 +19,13 @@ import Layout from '../layouts/Layout.astro';
       <div class="sub-info">
         <p><strong>Edge:</strong> +2 | <strong>Bane:</strong> −2</p>
         <p><strong>Double Edge:</strong> +1 tier | <strong>Double Bane:</strong> −1 tier</p>
-        <p><strong>Nat 19-20:</strong> Auto tier 3 + ekstra main action</p>
+        <p><strong>Nat 19-20:</strong> Auto tier 3 + extra main action</p>
       </div>
     </section>
 
     <!-- Turn Actions -->
     <section class="ref-section">
-      <h2>⚔️ Din Tur</h2>
+      <h2>⚔️ Your Turn</h2>
       <div class="action-list">
         <div class="action-item main">
           <strong>Main Action</strong>
@@ -46,35 +46,35 @@ import Layout from '../layouts/Layout.astro';
     <section class="ref-section">
       <h2>💀 Conditions</h2>
       <table class="compact conditions-table">
-        <tr><td>🩸 Bleeding</td><td>1d6+lvl dmg ved actions</td></tr>
-        <tr><td>😵 Dazed</td><td>Kun 1 handling/tur</td></tr>
-        <tr><td>😨 Frightened</td><td>Bane mod kilde</td></tr>
+        <tr><td>🩸 Bleeding</td><td>1d6+lvl dmg on actions</td></tr>
+        <tr><td>😵 Dazed</td><td>Only 1 action/turn</td></tr>
+        <tr><td>😨 Frightened</td><td>Bane vs source</td></tr>
         <tr><td>🤜 Grabbed</td><td>Speed 0</td></tr>
-        <tr><td>🛌 Prone</td><td>Bane strikes, edge mod dig</td></tr>
+        <tr><td>🛌 Prone</td><td>Strikes bane, edge vs you</td></tr>
         <tr><td>⛓️ Restrained</td><td>Speed 0, bane+edge</td></tr>
         <tr><td>🐢 Slowed</td><td>Speed 2, no shift</td></tr>
-        <tr><td>😤 Taunted</td><td>Dbl bane andre targets</td></tr>
-        <tr><td>💫 Weakened</td><td>Bane alle rolls</td></tr>
+        <tr><td>😤 Taunted</td><td>Dbl bane other targets</td></tr>
+        <tr><td>💫 Weakened</td><td>Bane all rolls</td></tr>
       </table>
-      <p class="save-info"><strong>Save:</strong> 1d10 ≥ 6 ved turens slut</p>
+      <p class="save-info"><strong>Save:</strong> 1d10 ≥ 6 at end of turn</p>
     </section>
 
     <!-- Positioning -->
     <section class="ref-section">
       <h2>📍 Position & Terrain</h2>
       <table class="compact">
-        <tr><td>Flanking</td><td>Edge på melee (modsatte sider)</td></tr>
-        <tr><td>High Ground</td><td>Edge (fuldt over target)</td></tr>
-        <tr><td>Cover</td><td>Bane på dmg abilities mod dig</td></tr>
-        <tr><td>Concealment</td><td>Bane på strikes mod dig</td></tr>
-        <tr><td>Difficult</td><td>+1 sq at entre, no shift</td></tr>
-        <tr><td>Opportunity</td><td>Melee free strike når de går</td></tr>
+        <tr><td>Flanking</td><td>Edge on melee (opposite sides)</td></tr>
+        <tr><td>High Ground</td><td>Edge (fully above target)</td></tr>
+        <tr><td>Cover</td><td>Bane on dmg abilities vs you</td></tr>
+        <tr><td>Concealment</td><td>Bane on strikes vs you</td></tr>
+        <tr><td>Difficult</td><td>+1 sq to enter, no shift</td></tr>
+        <tr><td>Opportunity</td><td>Melee free strike when they leave</td></tr>
       </table>
     </section>
 
     <!-- Classes -->
     <section class="ref-section">
-      <h2>🛡️ Klasser</h2>
+      <h2>🛡️ Classes</h2>
       <table class="compact classes-table">
         <tr><td>⚖️ Censor</td><td>Wrath</td></tr>
         <tr><td>✨ Conduit</td><td>Piety</td></tr>
@@ -86,12 +86,12 @@ import Layout from '../layouts/Layout.astro';
         <tr><td>🧠 Talent</td><td>Clarity*</td></tr>
         <tr><td>🎭 Troubadour</td><td>Drama</td></tr>
       </table>
-      <p class="note">*Clarity kan gå i minus (strained)</p>
+      <p class="note">*Clarity can go negative (strained)</p>
     </section>
 
     <!-- Characteristics -->
     <section class="ref-section">
-      <h2>📊 Karakteristikker</h2>
+      <h2>📊 Characteristics</h2>
       <div class="stats-mini">
         <div class="stat-mini"><span class="abbr">M</span> Might</div>
         <div class="stat-mini"><span class="abbr">A</span> Agility</div>
@@ -99,34 +99,34 @@ import Layout from '../layouts/Layout.astro';
         <div class="stat-mini"><span class="abbr">I</span> Intuition</div>
         <div class="stat-mini"><span class="abbr">P</span> Presence</div>
       </div>
-      <p class="note">Score: −5 til +5</p>
+      <p class="note">Score: −5 to +5</p>
     </section>
 
     <!-- Stamina -->
     <section class="ref-section">
       <h2>❤️ Stamina</h2>
       <table class="compact">
-        <tr><td>💛 Winded</td><td>Stamina ≤ halvdel</td></tr>
+        <tr><td>💛 Winded</td><td>Stamina ≤ half</td></tr>
         <tr><td>💀 Dying</td><td>Stamina ≤ 0 (bleeding, no Catch Breath)</td></tr>
-        <tr><td>☠️ Død</td><td>Stamina = −winded value</td></tr>
+        <tr><td>☠️ Dead</td><td>Stamina = −winded value</td></tr>
       </table>
-      <p class="note">Recovery Value = 1/3 af max Stamina</p>
+      <p class="note">Recovery Value = 1/3 of max Stamina</p>
     </section>
 
     <!-- Forced Movement -->
     <section class="ref-section">
       <h2>➡️ Forced Movement</h2>
       <table class="compact">
-        <tr><td>Push</td><td>Væk fra dig, lige linje</td></tr>
-        <tr><td>Pull</td><td>Mod dig, lige linje</td></tr>
-        <tr><td>Slide</td><td>Enhver retning</td></tr>
+        <tr><td>Push</td><td>Away from you, straight line</td></tr>
+        <tr><td>Pull</td><td>Toward you, straight line</td></tr>
+        <tr><td>Slide</td><td>Any direction</td></tr>
       </table>
-      <p class="note">Stability reducerer. Provokerer ikke OA.</p>
+      <p class="note">Stability reduces. Doesn't provoke OA.</p>
     </section>
   </div>
 
   <div class="print-button">
-    <button onclick="window.print()">🖨️ Print denne side</button>
+    <button onclick="window.print()">🖨️ Print this page</button>
   </div>
 </Layout>
 

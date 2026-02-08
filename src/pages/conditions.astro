@@ -5,63 +5,63 @@ const conditions = [
   {
     name: 'Bleeding',
     icon: '🩸',
-    effect: 'Når du bruger main action, triggered action, eller laver Might/Agility roll: Tab 1d6 + level Stamina bagefter.',
-    note: 'Kan ikke forhindres. Sker kun én gang per action.',
+    effect: 'When you use a main action, triggered action, or make a Might/Agility roll: Lose 1d6 + level Stamina afterward.',
+    note: 'Cannot be prevented. Only happens once per action.',
     severity: 'high'
   },
   {
     name: 'Dazed',
     icon: '😵',
-    effect: 'Du kan kun gøre ÉN ting på din tur: main action ELLER maneuver ELLER move action.',
-    note: 'Kan ikke bruge triggered actions, free triggered actions, eller free maneuvers.',
+    effect: 'You can only do ONE thing on your turn: main action OR maneuver OR move action.',
+    note: 'Cannot use triggered actions, free triggered actions, or free maneuvers.',
     severity: 'high'
   },
   {
     name: 'Frightened',
     icon: '😨',
-    effect: 'Bane på ability rolls mod kilden til din frygt. Kilden får edge mod dig. Du kan ikke frivilligt bevæge dig tættere på kilden.',
-    note: 'Ny frightened erstatter gammel hvis fra anden kilde.',
+    effect: 'Bane on ability rolls against the source of your fear. The source gets edge against you. You cannot voluntarily move closer to the source.',
+    note: 'New frightened replaces old if from different source.',
     severity: 'medium'
   },
   {
     name: 'Grabbed',
     icon: '🤜',
-    effect: 'Speed = 0. Kan ikke force moves (undtagen af den der holder dig). Bane på abilities der ikke targeter den der holder dig.',
-    note: 'Hvis grabber bevæger sig, følger du med. Teleport afslutter grabbed.',
+    effect: 'Speed = 0. Cannot be force moved (except by the grabber). Bane on abilities that don\'t target the grabber.',
+    note: 'If grabber moves, you move with them. Teleport ends grabbed.',
     severity: 'medium'
   },
   {
     name: 'Prone',
     icon: '🛌',
-    effect: 'Ligger fladt. Dine strikes tager bane. Melee abilities mod dig får edge.',
-    note: 'Skal crawle (koster +1 square). Kan ikke climb/jump/swim/fly. Stand Up maneuver for at rejse sig.',
+    effect: 'Lying flat. Your strikes take bane. Melee abilities against you get edge.',
+    note: 'Must crawl (costs +1 square). Cannot climb/jump/swim/fly. Stand Up maneuver to get up.',
     severity: 'low'
   },
   {
     name: 'Restrained',
     icon: '⛓️',
-    effect: 'Speed = 0. Kan ikke Stand Up. Kan ikke force moves. Bane på ability rolls og Might/Agility tests. Abilities mod dig får edge.',
-    note: 'Teleport afslutter restrained.',
+    effect: 'Speed = 0. Cannot Stand Up. Cannot be force moved. Bane on ability rolls and Might/Agility tests. Abilities against you get edge.',
+    note: 'Teleport ends restrained.',
     severity: 'high'
   },
   {
     name: 'Slowed',
     icon: '🐢',
-    effect: 'Din speed er 2 (medmindre den allerede er lavere). Du kan ikke shifte.',
+    effect: 'Your speed is 2 (unless already lower). You cannot shift.',
     note: '',
     severity: 'low'
   },
   {
     name: 'Taunted',
     icon: '😤',
-    effect: 'Double bane på ability rolls for abilities der IKKE targeter den der taunted dig.',
-    note: 'Kræver line of effect til taunter. Ny taunt erstatter gammel.',
+    effect: 'Double bane on ability rolls for abilities that do NOT target the one who taunted you.',
+    note: 'Requires line of effect to taunter. New taunt replaces old.',
     severity: 'medium'
   },
   {
     name: 'Weakened',
     icon: '💫',
-    effect: 'Bane på alle power rolls.',
+    effect: 'Bane on all power rolls.',
     note: '',
     severity: 'medium'
   }
@@ -70,22 +70,22 @@ const conditions = [
 
 <Layout title="Conditions" section="conditions">
   <h1>💀 Conditions</h1>
-  <p class="intro">Negative effekter der påvirker creatures. De fleste slutter med "save ends" eller ved kampens afslutning.</p>
+  <p class="intro">Negative effects that affect creatures. Most end with "save ends" or at the end of combat.</p>
 
   <section class="section">
     <h2>Saving Throws</h2>
     <div class="save-box">
-      <p>Ved slutningen af din tur kan du lave en <strong>saving throw</strong> for at afslutte "save ends" effekter:</p>
+      <p>At the end of your turn you can make a <strong>saving throw</strong> to end "save ends" effects:</p>
       <div class="save-roll">
         <span class="dice">1d10</span>
         <span class="result">≥ 6 = Success</span>
       </div>
-      <p class="note">Ingen modifiers. Bare rul 6 eller højere.</p>
+      <p class="note">No modifiers. Just roll 6 or higher.</p>
     </div>
   </section>
 
   <section class="section">
-    <h2>Alle Conditions</h2>
+    <h2>All Conditions</h2>
     <div class="conditions-grid">
       {conditions.map(c => (
         <div class={`condition-card ${c.severity}`}>
@@ -107,19 +107,19 @@ const conditions = [
         <thead>
           <tr>
             <th>Condition</th>
-            <th>Hovedeffekt</th>
+            <th>Main Effect</th>
           </tr>
         </thead>
         <tbody>
-          <tr><td>Bleeding</td><td>Tab Stamina ved actions</td></tr>
-          <tr><td>Dazed</td><td>Kun 1 ting per tur</td></tr>
-          <tr><td>Frightened</td><td>Bane mod kilde, kan ikke nærme sig</td></tr>
-          <tr><td>Grabbed</td><td>Speed 0, bane på andre targets</td></tr>
-          <tr><td>Prone</td><td>Strikes bane, melee mod dig edge</td></tr>
-          <tr><td>Restrained</td><td>Speed 0, bane+edge mod dig</td></tr>
-          <tr><td>Slowed</td><td>Speed 2, kan ikke shift</td></tr>
-          <tr><td>Taunted</td><td>Double bane på andre targets</td></tr>
-          <tr><td>Weakened</td><td>Bane på alle power rolls</td></tr>
+          <tr><td>Bleeding</td><td>Lose Stamina on actions</td></tr>
+          <tr><td>Dazed</td><td>Only 1 thing per turn</td></tr>
+          <tr><td>Frightened</td><td>Bane vs source, can't approach</td></tr>
+          <tr><td>Grabbed</td><td>Speed 0, bane on other targets</td></tr>
+          <tr><td>Prone</td><td>Strikes bane, melee vs you edge</td></tr>
+          <tr><td>Restrained</td><td>Speed 0, bane+edge vs you</td></tr>
+          <tr><td>Slowed</td><td>Speed 2, can't shift</td></tr>
+          <tr><td>Taunted</td><td>Dbl bane on other targets</td></tr>
+          <tr><td>Weakened</td><td>Bane on all rolls</td></tr>
         </tbody>
       </table>
     </div>

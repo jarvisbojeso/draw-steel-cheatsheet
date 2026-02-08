@@ -7,21 +7,21 @@ interface Props {
 const { title, section } = Astro.props;
 
 const nav = [
-  { href: '/', label: '⚔️ Oversigt', id: 'home' },
+  { href: '/', label: '⚔️ Overview', id: 'home' },
   { href: '/power-rolls', label: '🎲 Power Rolls', id: 'power-rolls' },
-  { href: '/combat', label: '⚔️ Kamp', id: 'combat' },
+  { href: '/combat', label: '⚔️ Combat', id: 'combat' },
   { href: '/conditions', label: '💀 Conditions', id: 'conditions' },
-  { href: '/classes', label: '🛡️ Klasser', id: 'classes' },
-  { href: '/quick-ref', label: '📋 Hurtig Ref', id: 'quick-ref' },
+  { href: '/classes', label: '🛡️ Classes', id: 'classes' },
+  { href: '/quick-ref', label: '📋 Quick Ref', id: 'quick-ref' },
 ];
 ---
 
 <!doctype html>
-<html lang="da">
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Draw Steel Cheatsheet - Hurtig reference for spillere" />
+    <meta name="description" content="Draw Steel Cheatsheet - Quick reference for players" />
     <link rel="icon" type="image/svg+xml" href="/draw-steel-cheatsheet/favicon.svg" />
     <title>{title} | Draw Steel Cheatsheet</title>
     <style is:global>
@@ -105,7 +105,7 @@ const nav = [
 
     <footer>
       <div class="container">
-        <p>Draw Steel © MCDM Productions. Dette er en fan-lavet reference.</p>
+        <p>Draw Steel © MCDM Productions. This is a fan-made reference.</p>
       </div>
     </footer>
 

@@ -4,16 +4,16 @@ import Layout from '../layouts/Layout.astro';
 
 <Layout title="Power Rolls" section="power-rolls">
   <h1>🎲 Power Rolls</h1>
-  <p class="intro">Den centrale mekanik i Draw Steel. Rul 2d10, læg din karakteristik til, og tjek resultatet.</p>
+  <p class="intro">The core mechanic in Draw Steel. Roll 2d10, add your characteristic, and check the result.</p>
 
   <section class="section">
-    <h2>Grundlæggende Roll</h2>
+    <h2>Basic Roll</h2>
     <div class="formula-big">
       <span class="dice">2d10</span>
       <span class="plus">+</span>
-      <span class="char">Karakteristik</span>
+      <span class="char">Characteristic</span>
       <span class="equals">=</span>
-      <span class="result">Resultat</span>
+      <span class="result">Result</span>
     </div>
   </section>
 
@@ -25,7 +25,7 @@ import Layout from '../layouts/Layout.astro';
           <span class="tier-num">Tier 1</span>
           <span class="tier-range">≤ 11</span>
         </div>
-        <p>Det værste udfald. Du gør noget, men det er minimalt. Ved abilities gør du stadig skade - bare ikke meget.</p>
+        <p>The worst outcome. You do something, but it's minimal. With abilities you still deal damage - just not much.</p>
       </div>
 
       <div class="tier tier-2">
@@ -33,7 +33,7 @@ import Layout from '../layouts/Layout.astro';
           <span class="tier-num">Tier 2</span>
           <span class="tier-range">12-16</span>
         </div>
-        <p>Solidt udfald. Du opnår det du prøver på med normal effekt.</p>
+        <p>Solid outcome. You achieve what you're attempting with normal effect.</p>
       </div>
 
       <div class="tier tier-3">
@@ -41,7 +41,7 @@ import Layout from '../layouts/Layout.astro';
           <span class="tier-num">Tier 3</span>
           <span class="tier-range">≥ 17</span>
         </div>
-        <p>Fantastisk udfald! Maksimal effekt, ofte med ekstra bonus.</p>
+        <p>Fantastic outcome! Maximum effect, often with extra bonus.</p>
       </div>
     </div>
   </section>
@@ -52,76 +52,76 @@ import Layout from '../layouts/Layout.astro';
       <div class="mod-card edge">
         <h3>Edge</h3>
         <div class="mod-value">+2</div>
-        <p>Situationsfordel. Stacker ikke - flere edges bliver til Double Edge.</p>
+        <p>Situational advantage. Doesn't stack - multiple edges become Double Edge.</p>
       </div>
 
       <div class="mod-card bane">
         <h3>Bane</h3>
         <div class="mod-value">−2</div>
-        <p>Situationsulempe. Stacker ikke - flere banes bliver til Double Bane.</p>
+        <p>Situational disadvantage. Doesn't stack - multiple banes become Double Bane.</p>
       </div>
 
       <div class="mod-card double-edge">
         <h3>Double Edge</h3>
         <div class="mod-value">+1 Tier</div>
-        <p>2+ edges uden banes. Ingen bonus, men dit tier stiger automatisk.</p>
+        <p>2+ edges without banes. No bonus, but your tier automatically increases.</p>
       </div>
 
       <div class="mod-card double-bane">
         <h3>Double Bane</h3>
         <div class="mod-value">−1 Tier</div>
-        <p>2+ banes uden edges. Ingen penalty, men dit tier falder automatisk.</p>
+        <p>2+ banes without edges. No penalty, but your tier automatically decreases.</p>
       </div>
     </div>
 
     <div class="info-box">
-      <strong>💡 Vigtigt:</strong> Edges og banes udligner hinanden 1:1. Hvis du har 2 edges og 1 bane, har du bare 1 edge (+2).
+      <strong>💡 Important:</strong> Edges and banes cancel each other 1:1. If you have 2 edges and 1 bane, you just have 1 edge (+2).
     </div>
   </section>
 
   <section class="section">
     <h2>Natural 19 & 20</h2>
     <div class="crit-box">
-      <h3>🎯 Kritisk Hit</h3>
-      <p>Når du ruller <strong>naturlig 19 eller 20</strong> på en ability roll med en main action:</p>
+      <h3>🎯 Critical Hit</h3>
+      <p>When you roll a <strong>natural 19 or 20</strong> on an ability roll with a main action:</p>
       <ul>
-        <li>Automatisk <strong>Tier 3</strong> resultat</li>
-        <li>Du får en <strong>ekstra main action</strong> med det samme!</li>
+        <li>Automatic <strong>Tier 3</strong> result</li>
+        <li>You get an <strong>extra main action</strong> immediately!</li>
       </ul>
-      <p class="note">Maneuvers kan ikke give kritiske hits.</p>
+      <p class="note">Maneuvers cannot trigger critical hits.</p>
     </div>
   </section>
 
   <section class="section">
-    <h2>De 5 Karakteristikker</h2>
+    <h2>The 5 Characteristics</h2>
     <div class="stats-grid">
       <div class="stat">
         <span class="stat-abbr">M</span>
         <span class="stat-name">Might</span>
-        <span class="stat-desc">Styrke, fysisk kraft</span>
+        <span class="stat-desc">Strength, physical power</span>
       </div>
       <div class="stat">
         <span class="stat-abbr">A</span>
         <span class="stat-name">Agility</span>
-        <span class="stat-desc">Koordination, hurtighed</span>
+        <span class="stat-desc">Coordination, speed</span>
       </div>
       <div class="stat">
         <span class="stat-abbr">R</span>
         <span class="stat-name">Reason</span>
-        <span class="stat-desc">Logik, viden</span>
+        <span class="stat-desc">Logic, knowledge</span>
       </div>
       <div class="stat">
         <span class="stat-abbr">I</span>
         <span class="stat-name">Intuition</span>
-        <span class="stat-desc">Instinkter, erfaring</span>
+        <span class="stat-desc">Instincts, experience</span>
       </div>
       <div class="stat">
         <span class="stat-abbr">P</span>
         <span class="stat-name">Presence</span>
-        <span class="stat-desc">Personlighed, karisma</span>
+        <span class="stat-desc">Personality, charisma</span>
       </div>
     </div>
-    <p class="note">Scores går fra −5 til +5. Gennemsnitligt menneske har 0 i alle.</p>
+    <p class="note">Scores range from −5 to +5. Average human has 0 in all.</p>
   </section>
 </Layout>
 
