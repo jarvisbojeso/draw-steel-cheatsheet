@@ -1,0 +1,312 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="Hurtig Reference" section="quick-ref">
+  <h1>📋 Hurtig Reference</h1>
+  <p class="intro">Alt det vigtigste på én side. Print den ud eller hav den åben under spil!</p>
+
+  <div class="print-grid">
+    <!-- Power Rolls -->
+    <section class="ref-section">
+      <h2>🎲 Power Rolls</h2>
+      <div class="formula">2d10 + Karakteristik</div>
+      <table class="compact">
+        <tr><td class="tier t1">Tier 1</td><td>≤ 11</td></tr>
+        <tr><td class="tier t2">Tier 2</td><td>12-16</td></tr>
+        <tr><td class="tier t3">Tier 3</td><td>≥ 17</td></tr>
+      </table>
+      <div class="sub-info">
+        <p><strong>Edge:</strong> +2 | <strong>Bane:</strong> −2</p>
+        <p><strong>Double Edge:</strong> +1 tier | <strong>Double Bane:</strong> −1 tier</p>
+        <p><strong>Nat 19-20:</strong> Auto tier 3 + ekstra main action</p>
+      </div>
+    </section>
+
+    <!-- Turn Actions -->
+    <section class="ref-section">
+      <h2>⚔️ Din Tur</h2>
+      <div class="action-list">
+        <div class="action-item main">
+          <strong>Main Action</strong>
+          <span>Ability, Free Strike, Charge, Defend, Heal</span>
+        </div>
+        <div class="action-item man">
+          <strong>Maneuver</strong>
+          <span>Aid, Catch Breath, Grab, Knockback, Hide, Stand Up</span>
+        </div>
+        <div class="action-item move">
+          <strong>Move Action</strong>
+          <span>Advance (speed), Disengage (shift 1), Ride</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Conditions Quick -->
+    <section class="ref-section">
+      <h2>💀 Conditions</h2>
+      <table class="compact conditions-table">
+        <tr><td>🩸 Bleeding</td><td>1d6+lvl dmg ved actions</td></tr>
+        <tr><td>😵 Dazed</td><td>Kun 1 handling/tur</td></tr>
+        <tr><td>😨 Frightened</td><td>Bane mod kilde</td></tr>
+        <tr><td>🤜 Grabbed</td><td>Speed 0</td></tr>
+        <tr><td>🛌 Prone</td><td>Bane strikes, edge mod dig</td></tr>
+        <tr><td>⛓️ Restrained</td><td>Speed 0, bane+edge</td></tr>
+        <tr><td>🐢 Slowed</td><td>Speed 2, no shift</td></tr>
+        <tr><td>😤 Taunted</td><td>Dbl bane andre targets</td></tr>
+        <tr><td>💫 Weakened</td><td>Bane alle rolls</td></tr>
+      </table>
+      <p class="save-info"><strong>Save:</strong> 1d10 ≥ 6 ved turens slut</p>
+    </section>
+
+    <!-- Positioning -->
+    <section class="ref-section">
+      <h2>📍 Position & Terrain</h2>
+      <table class="compact">
+        <tr><td>Flanking</td><td>Edge på melee (modsatte sider)</td></tr>
+        <tr><td>High Ground</td><td>Edge (fuldt over target)</td></tr>
+        <tr><td>Cover</td><td>Bane på dmg abilities mod dig</td></tr>
+        <tr><td>Concealment</td><td>Bane på strikes mod dig</td></tr>
+        <tr><td>Difficult</td><td>+1 sq at entre, no shift</td></tr>
+        <tr><td>Opportunity</td><td>Melee free strike når de går</td></tr>
+      </table>
+    </section>
+
+    <!-- Classes -->
+    <section class="ref-section">
+      <h2>🛡️ Klasser</h2>
+      <table class="compact classes-table">
+        <tr><td>⚖️ Censor</td><td>Wrath</td></tr>
+        <tr><td>✨ Conduit</td><td>Piety</td></tr>
+        <tr><td>🔥 Elementalist</td><td>Essence</td></tr>
+        <tr><td>💢 Fury</td><td>Ferocity</td></tr>
+        <tr><td>🧘 Null</td><td>Discipline</td></tr>
+        <tr><td>🗡️ Shadow</td><td>Insight</td></tr>
+        <tr><td>🎖️ Tactician</td><td>Focus</td></tr>
+        <tr><td>🧠 Talent</td><td>Clarity*</td></tr>
+        <tr><td>🎭 Troubadour</td><td>Drama</td></tr>
+      </table>
+      <p class="note">*Clarity kan gå i minus (strained)</p>
+    </section>
+
+    <!-- Characteristics -->
+    <section class="ref-section">
+      <h2>📊 Karakteristikker</h2>
+      <div class="stats-mini">
+        <div class="stat-mini"><span class="abbr">M</span> Might</div>
+        <div class="stat-mini"><span class="abbr">A</span> Agility</div>
+        <div class="stat-mini"><span class="abbr">R</span> Reason</div>
+        <div class="stat-mini"><span class="abbr">I</span> Intuition</div>
+        <div class="stat-mini"><span class="abbr">P</span> Presence</div>
+      </div>
+      <p class="note">Score: −5 til +5</p>
+    </section>
+
+    <!-- Stamina -->
+    <section class="ref-section">
+      <h2>❤️ Stamina</h2>
+      <table class="compact">
+        <tr><td>💛 Winded</td><td>Stamina ≤ halvdel</td></tr>
+        <tr><td>💀 Dying</td><td>Stamina ≤ 0 (bleeding, no Catch Breath)</td></tr>
+        <tr><td>☠️ Død</td><td>Stamina = −winded value</td></tr>
+      </table>
+      <p class="note">Recovery Value = 1/3 af max Stamina</p>
+    </section>
+
+    <!-- Forced Movement -->
+    <section class="ref-section">
+      <h2>➡️ Forced Movement</h2>
+      <table class="compact">
+        <tr><td>Push</td><td>Væk fra dig, lige linje</td></tr>
+        <tr><td>Pull</td><td>Mod dig, lige linje</td></tr>
+        <tr><td>Slide</td><td>Enhver retning</td></tr>
+      </table>
+      <p class="note">Stability reducerer. Provokerer ikke OA.</p>
+    </section>
+  </div>
+
+  <div class="print-button">
+    <button onclick="window.print()">🖨️ Print denne side</button>
+  </div>
+</Layout>
+
+<style>
+  h1 {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .intro {
+    color: var(--text-muted);
+    margin-bottom: 2rem;
+    font-size: 1.1rem;
+  }
+
+  .print-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1rem;
+  }
+
+  .ref-section {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 1rem;
+  }
+
+  .ref-section h2 {
+    font-size: 1rem;
+    color: var(--accent);
+    margin-bottom: 0.75rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .formula {
+    background: var(--bg);
+    padding: 0.5rem;
+    border-radius: 6px;
+    text-align: center;
+    font-family: monospace;
+    font-size: 1rem;
+    margin-bottom: 0.75rem;
+  }
+
+  .compact {
+    width: 100%;
+    font-size: 0.8rem;
+  }
+
+  .compact tr {
+    border-bottom: 1px solid var(--border);
+  }
+
+  .compact td {
+    padding: 0.35rem 0.5rem;
+  }
+
+  .compact td:first-child {
+    font-weight: 500;
+    white-space: nowrap;
+  }
+
+  .compact td:last-child {
+    color: var(--text-muted);
+    text-align: right;
+  }
+
+  .tier { font-weight: 600; }
+  .t1 { color: var(--red); }
+  .t2 { color: var(--accent); }
+  .t3 { color: var(--green); }
+
+  .sub-info {
+    margin-top: 0.75rem;
+    font-size: 0.8rem;
+  }
+
+  .sub-info p {
+    margin-bottom: 0.25rem;
+  }
+
+  .action-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .action-item {
+    padding: 0.5rem;
+    border-radius: 6px;
+    font-size: 0.8rem;
+  }
+
+  .action-item strong {
+    display: block;
+    font-size: 0.85rem;
+  }
+
+  .action-item span {
+    color: var(--text-muted);
+    font-size: 0.75rem;
+  }
+
+  .action-item.main { background: rgba(201, 74, 74, 0.1); border-left: 3px solid var(--red); }
+  .action-item.man { background: rgba(201, 162, 39, 0.1); border-left: 3px solid var(--accent); }
+  .action-item.move { background: rgba(74, 122, 201, 0.1); border-left: 3px solid var(--blue); }
+
+  .save-info {
+    margin-top: 0.75rem;
+    font-size: 0.8rem;
+    text-align: center;
+    background: var(--bg);
+    padding: 0.5rem;
+    border-radius: 6px;
+  }
+
+  .stats-mini {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 0.25rem;
+    text-align: center;
+    font-size: 0.75rem;
+  }
+
+  .stat-mini {
+    background: var(--bg);
+    padding: 0.5rem 0.25rem;
+    border-radius: 6px;
+  }
+
+  .abbr {
+    display: block;
+    font-weight: 700;
+    font-size: 1rem;
+    color: var(--accent);
+  }
+
+  .note {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    font-style: italic;
+    margin-top: 0.5rem;
+  }
+
+  .print-button {
+    margin-top: 2rem;
+    text-align: center;
+  }
+
+  .print-button button {
+    background: var(--accent);
+    color: var(--bg);
+    border: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: opacity 0.2s;
+  }
+
+  .print-button button:hover {
+    opacity: 0.9;
+  }
+
+  @media print {
+    .print-button { display: none; }
+    
+    .ref-section {
+      break-inside: avoid;
+      border: 1px solid #ccc;
+    }
+
+    body, html {
+      background: white;
+      color: black;
+    }
+
+    .intro { display: none; }
+  }
+</style>

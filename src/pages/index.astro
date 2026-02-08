@@ -1,0 +1,201 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="Oversigt" section="home">
+  <div class="hero">
+    <h1>Draw Steel <span class="accent">Cheatsheet</span></h1>
+    <p class="subtitle">Hurtig reference for heroisk taktisk fantasy</p>
+  </div>
+
+  <div class="grid">
+    <a href="/draw-steel-cheatsheet/power-rolls" class="card">
+      <span class="card-icon">🎲</span>
+      <h2>Power Rolls</h2>
+      <p>2d10 + karakteristik. Tier 1, 2 eller 3 outcomes.</p>
+    </a>
+
+    <a href="/draw-steel-cheatsheet/combat" class="card">
+      <span class="card-icon">⚔️</span>
+      <h2>Kamp</h2>
+      <p>Actions, maneuvers, bevægelse og taktiske muligheder.</p>
+    </a>
+
+    <a href="/draw-steel-cheatsheet/conditions" class="card">
+      <span class="card-icon">💀</span>
+      <h2>Conditions</h2>
+      <p>Bleeding, Dazed, Frightened, Grabbed og mere.</p>
+    </a>
+
+    <a href="/draw-steel-cheatsheet/classes" class="card">
+      <span class="card-icon">🛡️</span>
+      <h2>Klasser</h2>
+      <p>Alle 9 klasser med deres Heroic Resources.</p>
+    </a>
+
+    <a href="/draw-steel-cheatsheet/quick-ref" class="card">
+      <span class="card-icon">📋</span>
+      <h2>Hurtig Reference</h2>
+      <p>Alt det vigtigste på én side.</p>
+    </a>
+  </div>
+
+  <section class="core-rules">
+    <h2>🎯 Det Vigtigste</h2>
+    
+    <div class="rule-grid">
+      <div class="rule-box">
+        <h3>Power Roll</h3>
+        <div class="formula">2d10 + Karakteristik</div>
+        <ul>
+          <li><strong>Tier 1:</strong> 11 eller lavere</li>
+          <li><strong>Tier 2:</strong> 12-16</li>
+          <li><strong>Tier 3:</strong> 17 eller højere</li>
+        </ul>
+      </div>
+
+      <div class="rule-box">
+        <h3>Din Tur</h3>
+        <ul>
+          <li>1× <strong>Main Action</strong></li>
+          <li>1× <strong>Maneuver</strong></li>
+          <li>1× <strong>Move Action</strong></li>
+        </ul>
+        <p class="note">Rækkefølgen er valgfri!</p>
+      </div>
+
+      <div class="rule-box">
+        <h3>Edge & Bane</h3>
+        <ul>
+          <li><strong>Edge:</strong> +2 bonus</li>
+          <li><strong>Bane:</strong> −2 penalty</li>
+          <li><strong>Double Edge:</strong> +1 tier</li>
+          <li><strong>Double Bane:</strong> −1 tier</li>
+        </ul>
+      </div>
+
+      <div class="rule-box">
+        <h3>Kritisk Hit</h3>
+        <p>Natural 19 eller 20 på ability roll med main action:</p>
+        <ul>
+          <li>Automatisk Tier 3</li>
+          <li><strong>+1 ekstra main action!</strong></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</Layout>
+
+<style>
+  .hero {
+    text-align: center;
+    padding: 3rem 0 2rem;
+  }
+
+  h1 {
+    font-size: 2.5rem;
+    font-weight: 800;
+    margin-bottom: 0.5rem;
+  }
+
+  .accent {
+    color: var(--accent);
+  }
+
+  .subtitle {
+    color: var(--text-muted);
+    font-size: 1.125rem;
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1rem;
+    margin-bottom: 3rem;
+  }
+
+  .card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 1.5rem;
+    transition: all 0.2s;
+    color: var(--text);
+  }
+
+  .card:hover {
+    border-color: var(--accent-dim);
+    transform: translateY(-2px);
+    text-decoration: none;
+  }
+
+  .card-icon {
+    font-size: 2rem;
+    display: block;
+    margin-bottom: 0.75rem;
+  }
+
+  .card h2 {
+    font-size: 1.125rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .card p {
+    color: var(--text-muted);
+    font-size: 0.875rem;
+  }
+
+  .core-rules {
+    margin-top: 2rem;
+  }
+
+  .core-rules h2 {
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .rule-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1rem;
+  }
+
+  .rule-box {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 1.25rem;
+  }
+
+  .rule-box h3 {
+    font-size: 1rem;
+    color: var(--accent);
+    margin-bottom: 0.75rem;
+  }
+
+  .formula {
+    background: var(--bg);
+    padding: 0.5rem 0.75rem;
+    border-radius: 6px;
+    font-family: monospace;
+    font-size: 1.125rem;
+    margin-bottom: 0.75rem;
+    text-align: center;
+  }
+
+  .rule-box ul {
+    list-style: none;
+    font-size: 0.9rem;
+  }
+
+  .rule-box li {
+    padding: 0.25rem 0;
+  }
+
+  .note {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    font-style: italic;
+    margin-top: 0.5rem;
+  }
+</style>

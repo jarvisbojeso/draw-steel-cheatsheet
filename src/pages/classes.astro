@@ -1,0 +1,344 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+const classes = [
+  {
+    name: 'Censor',
+    icon: '⚖️',
+    resource: 'Wrath',
+    role: 'Warrior',
+    description: 'Trænet kriger dedikeret til en helgen eller gud. Blander martial prowess med guddommelig magt.',
+    style: 'Tank/Damage med healing support'
+  },
+  {
+    name: 'Conduit',
+    icon: '✨',
+    resource: 'Piety',
+    role: 'Caster',
+    description: 'Hengiven spellcasting præst af en helgen eller gud. Kanaliserer guddommelig energi.',
+    style: 'Healer/Support med offensive spells'
+  },
+  {
+    name: 'Elementalist',
+    icon: '🔥',
+    resource: 'Essence',
+    role: 'Caster',
+    description: 'Mage der kontrollerer elementære kræfter - jord, ild, vand, void og mere.',
+    style: 'Ranged damage med area control'
+  },
+  {
+    name: 'Fury',
+    icon: '💢',
+    resource: 'Ferocity',
+    role: 'Warrior',
+    description: 'Kriger der flyder med Primordial Chaos\' vildskab. Kaster sig ind i kamp.',
+    style: 'Aggressiv melee damage dealer'
+  },
+  {
+    name: 'Null',
+    icon: '🧘',
+    resource: 'Discipline',
+    role: 'Warrior',
+    description: 'Ubevæbnet psionisk kriger med evnen til at dæmpe supernatural effekter.',
+    style: 'Martial artist / anti-mage'
+  },
+  {
+    name: 'Shadow',
+    icon: '🗡️',
+    resource: 'Insight',
+    role: 'Striker',
+    description: 'Ekspert infiltrator og tyv der bruger magi til at snige og angribe.',
+    style: 'Stealth og burst damage'
+  },
+  {
+    name: 'Tactician',
+    icon: '🎖️',
+    resource: 'Focus',
+    role: 'Support',
+    description: 'Brilliant strateg og våbenekspert. Leder holdet og koordinerer angreb.',
+    style: 'Team buffer og positionering'
+  },
+  {
+    name: 'Talent',
+    icon: '🧠',
+    resource: 'Clarity',
+    role: 'Caster',
+    description: 'Mester af psionics - telekinese, telepati og mental kontrol.',
+    style: 'Psionisk controller. Clarity kan gå i minus (strained)!'
+  },
+  {
+    name: 'Troubadour',
+    icon: '🎭',
+    resource: 'Drama',
+    role: 'Striker',
+    description: 'Fortællende swashbuckler. Blander karisma, musik og sværdkamp.',
+    style: 'Flashy melee med party buffs'
+  }
+];
+---
+
+<Layout title="Klasser" section="classes">
+  <h1>🛡️ Klasser</h1>
+  <p class="intro">Draw Steel har 9 unikke klasser, hver med deres egen Heroic Resource og spillestil.</p>
+
+  <section class="section">
+    <h2>Heroic Resources</h2>
+    <div class="resource-info">
+      <p>Hver klasse har en <strong>Heroic Resource</strong> der bygges op under kamp og bruges til at aktivere kraftige abilities.</p>
+      <p>De fleste resources starter på 0 og stiger efterhånden. <strong>Talent</strong> er unik - deres Clarity kan gå i minus!</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Alle Klasser</h2>
+    <div class="classes-grid">
+      {classes.map(c => (
+        <div class="class-card">
+          <div class="class-header">
+            <span class="class-icon">{c.icon}</span>
+            <div>
+              <h3>{c.name}</h3>
+              <span class="class-role">{c.role}</span>
+            </div>
+          </div>
+          <div class="class-resource">
+            <span class="resource-label">Resource:</span>
+            <span class="resource-name">{c.resource}</span>
+          </div>
+          <p class="class-desc">{c.description}</p>
+          <p class="class-style">{c.style}</p>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Roller Oversigt</h2>
+    <div class="roles-grid">
+      <div class="role-card">
+        <h4>⚔️ Warrior</h4>
+        <p>Front-line fighters. Tåler skade og uddeler den.</p>
+        <ul>
+          <li>Censor</li>
+          <li>Fury</li>
+          <li>Null</li>
+        </ul>
+      </div>
+      <div class="role-card">
+        <h4>🎯 Striker</h4>
+        <p>Høj single-target damage. Mobile og deadly.</p>
+        <ul>
+          <li>Shadow</li>
+          <li>Troubadour</li>
+        </ul>
+      </div>
+      <div class="role-card">
+        <h4>✨ Caster</h4>
+        <p>Magiske kræfter. Area damage, control, healing.</p>
+        <ul>
+          <li>Conduit</li>
+          <li>Elementalist</li>
+          <li>Talent</li>
+        </ul>
+      </div>
+      <div class="role-card">
+        <h4>🎖️ Support</h4>
+        <p>Hjælper holdet med buffs og koordination.</p>
+        <ul>
+          <li>Tactician</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Quick Reference</h2>
+    <div class="quick-ref">
+      <table>
+        <thead>
+          <tr>
+            <th>Klasse</th>
+            <th>Resource</th>
+            <th>Primær Rolle</th>
+          </tr>
+        </thead>
+        <tbody>
+          {classes.map(c => (
+            <tr>
+              <td><span class="table-icon">{c.icon}</span> {c.name}</td>
+              <td>{c.resource}</td>
+              <td>{c.role}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  </section>
+</Layout>
+
+<style>
+  h1 {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .intro {
+    color: var(--text-muted);
+    margin-bottom: 2rem;
+    font-size: 1.1rem;
+  }
+
+  .section {
+    margin-bottom: 3rem;
+  }
+
+  .section h2 {
+    font-size: 1.25rem;
+    margin-bottom: 1rem;
+    color: var(--accent);
+  }
+
+  .resource-info {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 1.25rem;
+  }
+
+  .resource-info p {
+    margin-bottom: 0.5rem;
+  }
+
+  .resource-info p:last-child {
+    margin-bottom: 0;
+  }
+
+  .classes-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1rem;
+  }
+
+  .class-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 1.25rem;
+  }
+
+  .class-header {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 0.75rem;
+  }
+
+  .class-icon {
+    font-size: 2rem;
+  }
+
+  .class-card h3 {
+    font-size: 1.1rem;
+    margin-bottom: 0.125rem;
+  }
+
+  .class-role {
+    font-size: 0.75rem;
+    color: var(--accent);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+
+  .class-resource {
+    background: var(--bg);
+    padding: 0.5rem 0.75rem;
+    border-radius: 6px;
+    margin-bottom: 0.75rem;
+    font-size: 0.9rem;
+  }
+
+  .resource-label {
+    color: var(--text-muted);
+  }
+
+  .resource-name {
+    color: var(--accent);
+    font-weight: 600;
+  }
+
+  .class-desc {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    margin-bottom: 0.5rem;
+  }
+
+  .class-style {
+    font-size: 0.85rem;
+    color: var(--text);
+    font-style: italic;
+  }
+
+  .roles-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem;
+  }
+
+  .role-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 1.25rem;
+  }
+
+  .role-card h4 {
+    font-size: 1rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .role-card p {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    margin-bottom: 0.75rem;
+  }
+
+  .role-card ul {
+    list-style: none;
+    font-size: 0.9rem;
+  }
+
+  .role-card li {
+    padding: 0.2rem 0;
+    color: var(--accent);
+  }
+
+  .quick-ref {
+    overflow-x: auto;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9rem;
+  }
+
+  th, td {
+    padding: 0.75rem 1rem;
+    text-align: left;
+    border-bottom: 1px solid var(--border);
+  }
+
+  th {
+    background: var(--bg-card);
+    color: var(--accent);
+    font-weight: 600;
+  }
+
+  tr:hover td {
+    background: var(--bg-card);
+  }
+
+  .table-icon {
+    margin-right: 0.5rem;
+  }
+</style>
